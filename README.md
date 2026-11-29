@@ -35,7 +35,7 @@ I develop with **Claude Code** and **Cursor** (IDE & Automations), using AI agen
 
 ## 📫 Connect With Me
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@parksthecoder](https://github.com/parksthecoder)
 - LinkedIn: [linkedin.com/in/yourusername](https://linkedin.com/in/yourusername)
 
 ---
