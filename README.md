@@ -14,7 +14,7 @@ I build fast, modern web and desktop apps with TypeScript, from edge-deployed ba
 - **Databases:** Neon (Postgres), Turso (SQLite/Edge), MongoDB
 - **Desktop:** Electrobun, Electron, Tauri
 - **AI & Agents:** Hermes Agent (my go-to agent framework), LangChain, Transformers.js, RAG pipelines
-- **DevOps & Tools:** Docker, Git
+- **DevOps & Tools:** Railway, Docker, Git
 
 ---
 
